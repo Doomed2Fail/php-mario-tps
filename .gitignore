@@ -1,0 +1,13 @@
+# Fichiers temporaires et bases locales générées
+*.sqlite
+*.db
+.DS_Store
+Thumbs.db
+
+# Ignorer les fichiers uploadés tout en gardant les dossiers
+app-complete/uploads/*
+!app-complete/uploads/.gitkeep
+tp3-upload/uploads/*
+!tp3-upload/uploads/.gitkeep
+app-complete/data/*
+!app-complete/data/.gitkeep
