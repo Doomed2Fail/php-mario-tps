@@ -104,10 +104,3 @@ php-mario-tps/
 4. Ouvre dans ton navigateur :
    - Plateforme complète : `http://localhost/php-mario-tps/app-complete/`
    - Ou chaque TP séparément : `http://localhost/php-mario-tps/tp1-formulaire/`, etc.
-
----
-
-## Déploiement en ligne
-
-- **Alwaysdata / InfinityFree (PHP + MySQL gratuit)** : uploader les fichiers, importer `database.sql` et renseigner les identifiants MySQL dans `config/db.php` (ou variables d'environnement `DB_HOST`, `DB_USER`, `DB_PASS`, `DB_NAME`).
-- **Render (Docker gratuit)** : connecter le dépôt GitHub et choisir le runtime **Docker** (le `Dockerfile` est déjà prêt).
